@@ -71,36 +71,23 @@
     }
 
     .flavor-profile-card {
-      padding: 3rem 2rem;
+      padding: 2.5rem 2rem;
       border: 1px solid var(--border-color);
       border-radius: var(--border-radius);
       text-align: center;
-      transition: var(--transition);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
       background: var(--card-bg);
+      box-shadow: var(--shadow);
       flex: 0 1 350px;
     }
 
     .flavor-profile-card:hover {
-      background: var(--primary-color);
-      color: #fff;
-      border-color: var(--primary-color);
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(11, 31, 58, 0.1);
     }
 
-    .flavor-profile-card:hover h1,
-    .flavor-profile-card:hover h2,
-    .flavor-profile-card:hover h3,
-    .flavor-profile-card:hover h4,
-    .flavor-profile-card:hover h5,
-    .flavor-profile-card:hover h6 {
-      color: #ffffff !important;
-    }
-
-    .flavor-profile-card:hover .fp-icon {
-      color: var(--secondary-color);
-    }
-
-    .flavor-profile-card:hover p {
-      color: rgba(255, 255, 255, 0.9);
+    [data-theme="dark"] .flavor-profile-card:hover {
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
     }
 
     .fp-icon {
